@@ -103,7 +103,12 @@ function calcularSueldo() {
 		  Presentismo = 180000;
 		  viatico = 545000;
 		  sumnorem = 70000;
-	  }
+	  }else if ( mes == "diciembre26"){
+      basico = 1085000;
+      Presentismo = 180000;
+      viatico = 545000;
+      sumnorem = 120000;
+    }
 		
 
 
@@ -144,19 +149,21 @@ function calcularSueldo() {
       //Validacion de sindicato.
       let total
       if (sindicato) {
+        //descuento de 3% con afiliación.
         total = totalA - totalDescuento - descsindi + totalNoRem;
       } else {
-        total = totalA  - totalDescuento + totalNoRem;
-            descsindi = 0;
+        //descuento de 2% sin afiliación.
+        descsindi = totalA * 0.02;
+        total = totalA  - totalDescuento - descsindi + totalNoRem;
       }
       //suma de no remunerativo
       document.getElementById("resultado").innerHTML = `
-        <img src="./img/Logo.jpeg" alt="imagen" style="position: absolute; opacity:0.2; width: 100%; height: 100%;object-fit: cover; top: 0; left: 0; z-index: 0;">
+        <img src="./img/otono.png" alt="imagen" style="position: absolute; opacity:0.2; width: 100%; height: 100%;object-fit: cover; top: 0; left: 0; z-index: 0;">
         <div style="margin: 20px; position: relative;z-index: 1">
         <span style="color: red"class="cerrar">&times;</span>
         <table>
         <tr>
-          <th colspan="4">Recibo de Sueldo</th>
+          <th colspan="4">RECIBO DE SUELDO</th>
         </tr>
         <tr>
           <th>CONCEPTO</th>
@@ -231,7 +238,7 @@ function calcularSueldo() {
           <td>$${oSocialAcuerdos.toFixed(2)}</td>
         </tr>
         <tr>
-          <td>APORTE SINDICAL</td>
+          <td>APORTE SINDICAL/SOLIDARIO</td>
           <td></td>
           <td></td>
           <td>$${descsindi.toFixed(2)}</td>
@@ -261,7 +268,6 @@ function calcularSueldo() {
           <td>$${total.toFixed(2)}</td>
         </tr>
         </table>
-	        <img src="./img/puglie-pug.gif" alt="archivo.gif" width="200px" style="margin: auto">
         </div>
       `;
        document.querySelector(".cerrar").addEventListener("click", function() {

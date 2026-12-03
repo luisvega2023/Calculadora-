@@ -1,13 +1,15 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
     :root{
-      --color-primario: #eaf4ff;
-      --background-input: #FFFFFF;
-      --buttom: #3b82f6;
+      --color-primario: #E9C46A;
+      --background-input: #F5E6D3;
+      --buttom: #E76F51;
     }
     body {
       font-family: serif;
       margin: 20px;
       background-color: #E7F2EF;
-      background-image: url(../img/Fondo.jpeg);
+      background-image: url(../img/fondootono.png);
       background-size: cover;
     }
     button:hover{
@@ -17,33 +19,46 @@
       background-color: var(--buttom);
       color: white;
       border-radius: 7px;
+      border: none;
     }
     .button-1{
-      font-size: 17px;
-      width: 150px;
+      font-size: large;
+      width: 300px;
       height: 50px;
+    }
+    .button-2{
+      padding: 5px;
     }
     h1 {
       text-align: center;
+      font-family: "Changa One", sans-serif;
     }
-    label, input {
+    label, input, select {
       display: block;
       margin: 10px 0;
-    
+      border: 1px solid #E9C46A;
+      border-radius: 5px;
+    }
+    input:focus, select:focus {
+      outline: none;
+      border-color: #FF7F50;
     }
     label{
         color: #333;
     }
     input[type="number"],select {
-      width: 200px;
+      width: 300px;
+      height: 30px;
       margin: 0px;
       padding: 0px;
       background-color: var(--background-input);
-      border-radius: 6px;
       color: #1f2937;
     }
     fieldset{
+      width: 300px;
       border: 2px solid var(--background-input);
+      border-radius: 5px;
+      margin-bottom: 10px;
     }
     table{
       border-collapse: collapse;
@@ -92,8 +107,8 @@
       display:block;
     }
     .logo_1{
-      width: 100px;
-      border-radius: 50%;
+      width: 130px;
+      border-radius:50%;
       box-shadow: 5px 5px 5px black;
     }
     .resultado {
@@ -122,7 +137,7 @@
       margin: 15px;
       padding: 15px;
       background-color: var(--color-primario);
-      width: 300px;
+      width: 400px;
       height: 100%;
       box-shadow: 5px 5px 5px var(--background-input);
       border: 1px solid var(--background-input);
