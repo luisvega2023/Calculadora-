@@ -196,6 +196,12 @@ function calcularSueldo() {
           <td></td>
         </tr>
         <tr>
+          <td>HORAS AL 100% SEGURIDAD</td>
+          <td>$${totalHs100.toFixed(2)}</td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
           <td>AD POR PRESENTISMO</td>
           <td>$${Presentismo}</td>
           <td></td>
