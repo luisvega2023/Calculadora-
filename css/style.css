@@ -139,7 +139,7 @@
       background-color: var(--color-primario);
       width: 400px;
       height: 100%;
-      box-shadow: 5px 5px 5px var(--background-input);
+      box-shadow: 5px 5px 5px rgb(50 50 135);
       border: 1px solid var(--background-input);
       border-radius: 15px;
     }
